@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824734905824",
+    "project_id": "cryptopos-mx-83b2d",
+    "storage_bucket": "cryptopos-mx-83b2d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824734905824:android:b8c52f80c873d4215f6785",
+        "android_client_info": {
+          "package_name": "com.example.proyectocrypto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMgct2Qyh_inOnJgaO8iyg3qeyobH6bEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
